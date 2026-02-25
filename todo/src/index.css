@@ -1,0 +1,99 @@
+.container{
+  width: 100%;
+  height: 100vh;
+  margin:0;
+  padding: 30px;
+  color: white;
+  font-size: 2rem;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ background-image: linear-gradient(to right top, #153b74, #1e5991, #2e79ad, #449ac8, #5fbbe1);
+  display: flex;
+  flex-direction: column;
+  justify-content:flex-start;
+  align-items: center;
+
+}
+input{
+  padding: 10px 30px;
+  width: 300px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border: none;
+  border-radius: 5px;
+}
+input:focus{
+  outline: none;
+   box-shadow: rgba(26, 25, 25, 0.9) 0px 5px 15px;
+   border:2px solid rgb(133, 216, 241);
+}
+.lists{
+  margin-top: 0px;
+  color: black;
+  font-size: 1.2rem;
+}
+.box{
+  width: 500px;
+  background-color: white;
+  margin-top: 30px;
+  padding: 30px;
+   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+   border-radius: 15px;
+}
+.addBtn{
+  margin-left: 30px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: rgb(238, 109, 109);
+  color: white;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.addBtn:hover,.deleteBtn:hover,.completeBtn:hover{
+  transform: scale(1.08);
+  transition: all 0.2s linear;
+}
+.deleteBtn{
+   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  padding: 5px 15px;
+  background-color: #c01b23;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+.completeBtn{
+  padding: 5px 15px;
+  background-color: #1bc08f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.line{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0px;
+}
+@media(max-width:768px){
+  .container{
+    width: 100%;
+    padding: 10px;
+  }
+  h1{
+    font-size: 2.3rem;
+    margin-top: 30px;
+  }
+  input:focus{
+    border: none;
+  }
+  input{
+    width: 40%;
+  }
+  .box{
+   width: 80%;
+  }
+  
+  .head{
+    width:100%;
+  }
+}
