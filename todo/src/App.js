@@ -1,9 +1,11 @@
-import TodoApp from "./components/TodoApp";
+import Toggle from "./components/Toggle";
+
+
 
 function App() {
   return (
     <div >
-    <TodoApp></TodoApp>
+<Toggle></Toggle>
     </div>
   );
 }
